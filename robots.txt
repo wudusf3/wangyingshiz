@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wudusf3.github.io/wangyingshiz/sitemap.xml
